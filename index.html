@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Техбург — точная металлообработка на заказ</title>
-<meta name="description" content="Техбург — средне- и крупносерийное изготовление деталей диаметром до 50 мм на автоматах продольного точения. Металлы и пластики, работа по чертежам заказчика, ГОСТ Р ИСО 9001.">
+<meta name="description" content="Техбург — средне- и крупносерийное изготовление малогабаритных деталей из различных материалов на автоматах продольного точения. Работа по чертежам заказчика, ГОСТ Р ИСО 9001.">
 <link rel="icon" href="assets/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -366,7 +366,7 @@
     <div class="wrap rv">
       <span class="tag">Контрактное производство</span>
       <h1 id="h1">Точность, которую <span class="alt">можно держать в&nbsp;руках</span></h1>
-      <p class="lead">Специализируемся на средне- и крупносерийном изготовлении малогабаритных деталей диаметром до 50 мм на автоматах продольного точения. Работаем с металлами и пластиками по чертежам заказчика.</p>
+      <p class="lead">Специализируемся на средне- и крупносерийном изготовлении малогабаритных деталей из различных материалов на автоматах продольного точения.</p>
       <div class="cta"><a class="btn" href="#rfq">Отправить чертёж</a><a class="btn light" href="#works">Смотреть изделия</a></div>
     </div>
     <div class="stage">
@@ -386,7 +386,7 @@
 
   <div class="wrap">
     <div class="stats rv">
-      <div><b>До 50 мм</b><span>Диаметр изготавливаемых деталей</span></div>
+      <div><b>ЧПУ</b><span>Автоматы продольного точения</span></div>
       <div><b>8 видов</b><span>обработки и покрытий в одном контракте</span></div>
       <div><b>ISO 9001</b><span>Сертифицированная система качества</span></div>
       <div><b>95%</b><span>заказчиков с нами с момента основания</span></div>
@@ -599,15 +599,14 @@
     requestAnimationFrame(step);
   })).observe(cnt);
 
-  // Cookie notice: shown until accepted; acceptance remembered in this browser
+  // Cookie and analytics notice: remember dismissal for this notice version
   (() => {
-    const KEY = 'techburg-cookie-ok';
+    const KEY = 'techburg-cookie-metrika-ok-v1';
     try { if (localStorage.getItem(KEY)) return; } catch (e) {}
-    document.body.insertAdjacentHTML('beforeend', `<div class="cookie" id="cookie" role="region" aria-label="Уведомление о cookies">
-      <span>Мы используем cookies, чтобы сайт работал корректно. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="privacy.html" target="_blank">политикой конфиденциальности</a>.</span>
+    document.body.insertAdjacentHTML('beforeend', `<div class="cookie on" id="cookie" role="region" aria-label="Уведомление о cookies и Яндекс Метрике">
+      <span>Мы используем файлы cookies и Яндекс Метрику для корректной работы сайта и анализа посещаемости. Подробнее — в <a href="privacy.html" target="_blank" rel="noopener">политике конфиденциальности</a>.</span>
       <button class="btn" type="button">Понятно</button></div>`);
     const box = document.getElementById('cookie');
-    setTimeout(() => box.classList.add('on'), 1200);
     box.querySelector('button').addEventListener('click', () => {
       try { localStorage.setItem(KEY, '1'); } catch (e) {}
       box.classList.remove('on');
